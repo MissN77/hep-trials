@@ -1,0 +1,15 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Trial link opens</title>
+<style>body{font-family:system-ui,sans-serif;background:#fff;color:#1e213c;max-width:720px;margin:0 auto;padding:16px}h1{font-size:1.4rem}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #ddd}th{background:#f3f4f8}</style></head>
+<body><h1>HEP Science trial link opens</h1><p id="s">Loading&hellip;</p><table id="t" hidden><thead><tr><th>When (UK)</th><th>School</th><th>Resource</th></tr></thead><tbody></tbody></table>
+<script>
+fetch("https://pimhwskthibxkpfjlkfu.supabase.co/rest/v1/hep_trial_opens?select=opened_at,school,resource&order=opened_at.desc&limit=500",{headers:{"apikey":"sb_publishable_znFem3tlw_EvbsNN01QQRA_LD2Wqt1r"}})
+.then(function(r){return r.json()}).then(function(rows){
+  var tb=document.querySelector("tbody");
+  rows.forEach(function(r){var tr=document.createElement("tr");
+    var d=new Date(r.opened_at).toLocaleString("en-GB",{timeZone:"Europe/London",weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+    [d,r.school,r.resource].forEach(function(x){var td=document.createElement("td");td.textContent=x||"";tr.appendChild(td)});tb.appendChild(tr)});
+  document.getElementById("s").textContent=rows.length?rows.length+" opens so far.":"No opens yet.";
+  document.getElementById("t").hidden=!rows.length;
+}).catch(function(){document.getElementById("s").textContent="Could not load the log. Try again in a minute.";});
+</script></body></html>

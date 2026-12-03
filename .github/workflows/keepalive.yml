@@ -1,0 +1,9 @@
+name: keep log awake
+on:
+  schedule: [{cron: "0 7 */3 * *"}]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS "https://pimhwskthibxkpfjlkfu.supabase.co/rest/v1/hep_trial_opens?select=id&limit=1" -H "apikey: sb_publishable_znFem3tlw_EvbsNN01QQRA_LD2Wqt1r" > /dev/null
