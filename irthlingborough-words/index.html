@@ -1,0 +1,15 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>HEP Science trial resources</title>
+<style>body{font-family:system-ui,sans-serif;background:#fff;color:#1e213c;display:grid;place-items:center;min-height:100vh;margin:0;padding:16px}a{color:#ef233c}</style></head>
+<body><p>Opening the HEP Science trial resources&hellip; <a href="https://drive.google.com/drive/folders/1Pi1_E30pVCXdLlrQ81cpIpMJVXCxyGXi">Click here if nothing happens.</a></p>
+<script>
+var dest = "https://drive.google.com/drive/folders/1Pi1_E30pVCXdLlrQ81cpIpMJVXCxyGXi";
+var go = function(){ location.replace(dest); };
+try {
+  fetch("https://pimhwskthibxkpfjlkfu.supabase.co/rest/v1/hep_trial_opens", {method:"POST", keepalive:true,
+    headers:{"apikey":"sb_publishable_znFem3tlw_EvbsNN01QQRA_LD2Wqt1r","Content-Type":"application/json","Prefer":"return=minimal"},
+    body: JSON.stringify({school:"Irthlingborough Junior (LFLET)", resource:"KS2 Glossaries and Word Cards", user_agent:navigator.userAgent.slice(0,390)})
+  }).finally(go);
+  setTimeout(go, 1500);
+} catch(e) { go(); }
+</script></body></html>
