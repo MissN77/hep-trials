@@ -1,11 +1,16 @@
 {
-  "banks-road": {
-    "school": "Banks Road Primary (Liverpool)",
-    "resource": "EYFS Science Packs",
-    "folder": "1whC2AaL1tDGRmLc7_NLFSlnPyxmAa3Mq"
-  },
   "irthlingborough-words": {
     "school": "Irthlingborough Junior (LFLET)",
+    "resource": "KS2 Glossaries and Word Cards",
+    "folder": "1Pi1_E30pVCXdLlrQ81cpIpMJVXCxyGXi"
+  },
+  "banks-road-eyfs": {
+    "school": "Banks Road Primary (Liverpool)",
+    "resource": "EYFS Science Packs",
+    "folder": "12sOhH2d3vKtbR7W7K3tPHre_Y_otL_lh"
+  },
+  "banks-road-words": {
+    "school": "Banks Road Primary (Liverpool)",
     "resource": "KS2 Glossaries and Word Cards",
     "folder": "1Pi1_E30pVCXdLlrQ81cpIpMJVXCxyGXi"
   }
